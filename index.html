@@ -196,9 +196,9 @@ a.logo{text-decoration:none}
   <section class="sec">
     <h2>El espacio</h2>
     <div class="yours">
-      <div class="card" data-open="puesto" data-group="trabajo">
-        <div class="ph"><img src="fotos/puesto.jpg" alt="" loading="lazy"></div>
-        <div class="tx"><h3>Zona de trabajo</h3><p>Tres puestos con mesas y sillas, y armarios para guardar cosas.</p><button class="see" type="button">Ver 3 fotos <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+      <div class="card" data-open="entrada" data-group="trabajo">
+        <div class="ph"><img src="fotos/entrada.jpg" alt="" loading="lazy"></div>
+        <div class="tx"><h3>Zona de trabajo</h3><p>Tres puestos con mesas y sillas, y armarios para guardar cosas.</p><button class="see" type="button">Ver 2 fotos <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
       </div>
       <div class="card" data-open="sala" data-group="reuniones">
         <div class="ph"><img src="fotos/sala.jpg" alt="" loading="lazy"></div>
@@ -223,7 +223,7 @@ a.logo{text-decoration:none}
         <li><b>Sin ruido de calle</b><span>La oficina da a un patio interior</span></li>
       </ul>
     </div>
-    <button class="pic" type="button" data-open="entrada" data-group="trabajo" aria-label="Ampliar foto: Zona de trabajo vista desde la ventana"><img src="fotos/entrada.jpg" alt="Zona de trabajo vista desde la ventana" loading="lazy"></button>
+    <button class="pic" type="button" data-open="reuniones" data-group="todas" aria-label="Ampliar foto: Vista hacia la sala de reuniones"><img src="fotos/reuniones.jpg" alt="Vista hacia la sala de reuniones" loading="lazy"></button>
   </section>
 
   <section class="all">
@@ -281,7 +281,7 @@ a.logo{text-decoration:none}
 </div>
 <script>
 (function(){
-  var groups={trabajo:['puesto','entrada','ventana'],reuniones:['sala','reuniones'],office:['ventana'],todas:['sala','puesto','entrada','ventana','reuniones']};
+  var groups={trabajo:['entrada','ventana'],reuniones:['sala','reuniones'],office:['ventana'],todas:['sala','puesto','entrada','ventana','reuniones']};
   var order=[];
   var lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap'),cnt=document.getElementById('lbn'),cur=0,last=null;
   function srcOf(k){var el=document.querySelector('[data-k="'+k+'"] img');return el}
