@@ -1,0 +1,7 @@
+{
+  "nombre": "Oficina Plaça Molina",
+  "publicar": [
+    { "rutas": ["README.md", "**/*.md", ".github/"], "como": "nada" },
+    { "rutas": ["**"], "como": "pages", "donde": "el anuncio de la oficina" }
+  ]
+}

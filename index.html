@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oficina en alquiler junto a Plaça Molina</title>
+<meta name="claude:search" content="Ficha web de una oficina amueblada en alquiler, para compartir por WhatsApp. Muestra fotos por zonas con visor, lo que incluye el precio, las condiciones y un botón para escribir por WhatsApp. Estilo de anuncio inmobiliario con colores marfil, verde azulado y coral.">
+<meta name="description" content="Oficina amueblada en Balmes con Vía Augusta, junto a Plaça Molina. Para una persona o un equipo de dos o tres. 450 €/mes + IVA con todo incluido.">
+<meta property="og:title" content="Oficina en alquiler junto a Plaça Molina">
+<meta property="og:description" content="Para 1 a 3 personas · todo incluido · 450 €/mes + IVA · libre ya">
+<meta property="og:image" content="https://oficina.utilo.digital/compartir.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Oficina con sala de reuniones y puestos de trabajo junto a Plaça Molina, 450 € al mes + IVA">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://oficina.utilo.digital/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&family=Nunito:wght@400;500;700&display=swap">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+/* Layout: ficha de la oficina en una columna con la identidad de Utilo — marfil de fondo, verde azulado para bloques, un solo coral (el botón de WhatsApp), amarillo solo en subrayados */
+:root{
+  --ivory:#FFFCF7; --teal:#0E8A7A; --teal-dark:#0B6E61; --night:#1C2B26;
+  --peach:#FFE9D2; --coral:#FF5A3C; --sun:#FFC845;
+  --display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito","Trebuchet MS",system-ui,sans-serif;
+  color-scheme:light;
+}
+body{background:var(--ivory);color:var(--night);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding-block:28px 64px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);font-weight:500;margin:0;text-wrap:balance;color:var(--night)}
+h1{font-size:clamp(34px,6.4vw,54px);line-height:1.1}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.15}
+h3{font-size:21px;line-height:1.2}
+.u{border-bottom:6px solid var(--sun);padding-bottom:1px}
+.label{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);margin:0}
+p{margin:0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* Portada */
+.top{display:flex;flex-direction:column;gap:24px}
+.intro{display:flex;flex-direction:column;gap:12px}
+.lead{font-size:19px;max-width:56ch}
+.cover{all:unset;cursor:zoom-in;display:block;border-radius:20px;overflow:hidden;aspect-ratio:3/2;max-width:100%;background:var(--peach)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.facts{background:var(--peach);border-radius:20px;padding:8px 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.fact{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid rgba(28,43,38,.35);min-width:0}
+.fact:nth-last-child(-n+2){border-bottom:0}
+.fact span{font-weight:700}
+.fact b{font-family:var(--display);font-weight:500;font-size:26px;color:var(--teal);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fact b small{font-family:var(--body);font-size:15px;font-weight:500;color:var(--night)}
+@media (max-width:620px){.facts{grid-template-columns:1fr;padding:4px 20px}.fact:nth-last-child(2){border-bottom:1px solid rgba(28,43,38,.35)}}
+
+/* Lo que tendrías tú */
+.sec{display:flex;flex-direction:column;gap:22px}
+.yours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:720px){.yours{grid-template-columns:minmax(0,1fr)}}
+.yours.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.yours.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.yours.four{grid-template-columns:minmax(0,1fr)}}
+.card{all:unset;cursor:pointer;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#fff;border:2px solid var(--peach);transition:border-color .2s}
+.card:hover{border-color:var(--teal)}
+.card:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--peach)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.card .tx{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .tx p{font-size:16px}
+.see{all:unset;cursor:pointer;margin-top:auto;padding-top:8px;font-weight:700;font-size:15px;color:var(--teal-dark);display:inline-flex;align-items:center;gap:6px;align-self:flex-start}
+.see:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+/* Carrusel dentro de la tarjeta: se desliza sin abrir el visor */
+.card,.card .ph{min-width:0}
+.card .ph{position:relative}
+.track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.card .ph .track img{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;transform:none!important}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;align-items:center;gap:6px;pointer-events:none}
+.dots i{width:8px;height:8px;border-radius:4px;background:rgba(255,252,247,.6);box-shadow:0 0 0 1px rgba(28,43,38,.18);transition:width .2s,background .2s}
+.dots i.on{width:20px;background:var(--ivory)}
+.nav{all:unset;position:absolute;top:50%;margin-top:-20px;width:40px;height:40px;border-radius:50%;background:rgba(255,252,247,.92);color:var(--night);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transition:opacity .2s;box-shadow:0 2px 10px rgba(28,43,38,.2)}
+.nav svg{width:18px;height:18px}
+.nav.prev{left:10px}.nav.next{right:10px}
+.card:hover .nav,.nav:focus-visible{opacity:1}
+.nav:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.nav[disabled]{visibility:hidden}
+@media (hover:none){.nav{display:none}}
+.see svg{width:16px;height:16px}
+
+/* El piso */
+.flat{background:var(--teal);color:var(--ivory);border-radius:20px;padding:36px clamp(20px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.flat h2{color:var(--ivory)}
+.flat .label{color:var(--ivory);opacity:.85}
+.flat ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column}
+.flat li{padding:12px 0;border-top:1px solid rgba(255,252,247,.35);display:flex;flex-direction:column}
+.flat li b{font-family:var(--display);font-weight:500;font-size:20px}
+.flat li span{font-size:15px;opacity:.9}
+.flat .pic{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;aspect-ratio:3/4;max-width:100%}
+.flat .pic img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:720px){.flat{grid-template-columns:1fr}.flat .pic{aspect-ratio:4/3}}
+
+.all{display:flex}
+.allbtn{all:unset;cursor:pointer;display:flex;align-items:center;gap:20px;width:100%;box-sizing:border-box;background:var(--peach);border-radius:20px;padding:18px 24px;border:2px solid var(--peach);transition:border-color .2s}
+.allbtn:hover{border-color:var(--teal)}
+.allbtn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.allbtn .stack{display:flex;flex:none}
+.allbtn .stack img{width:64px;height:64px;object-fit:cover;border-radius:12px;border:3px solid var(--ivory);margin-left:-18px}
+.allbtn .stack img:first-child{margin-left:0}
+.allbtn .t{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.allbtn .t b{font-family:var(--display);font-weight:500;font-size:22px}
+.allbtn .t span{font-size:15px}
+.allbtn > svg{width:24px;height:24px;color:var(--teal-dark);flex:none}
+@media (max-width:480px){.allbtn{gap:14px;padding:16px}.allbtn .stack img{width:48px;height:48px;margin-left:-14px}}
+/* Fotos */
+.album{display:flex;flex-direction:column;gap:28px}
+.zone{display:flex;flex-direction:column;gap:12px}
+.zone-head{display:flex;align-items:baseline;gap:10px}
+.zone-head .n{font-size:14px;color:var(--teal-dark);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--peach);display:block}
+.grid button.wide{grid-column:span 2}
+.grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease, filter .3s}
+.grid button:hover img{transform:scale(1.04)}
+.grid button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+/* Sobre mí y contacto */
+.me{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;max-width:720px}
+.me .av{width:64px;height:64px;border-radius:50%;background:var(--teal);color:var(--ivory);font-family:var(--display);font-size:28px;display:flex;align-items:center;justify-content:center}
+.me p{max-width:60ch}
+.contact{background:var(--peach);border-radius:20px;padding:32px clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:18px}
+.contact .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.wa{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px 26px;border-radius:10px;min-height:24px}
+.wa svg{width:20px;height:20px}
+.num{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.num span{font-family:var(--display);font-size:24px;color:var(--night);user-select:all;font-variant-numeric:tabular-nums}
+.copy{background:transparent;border:2px solid var(--teal-dark);color:var(--teal-dark);font-weight:700;font-size:15px;padding:8px 14px;border-radius:10px;cursor:pointer}
+.small{font-size:15px}
+footer{font-size:14px;color:var(--teal-dark);text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.utilo{border:2px solid var(--peach);border-radius:20px;padding:24px clamp(20px,4vw,32px);display:flex;flex-direction:column;gap:10px;max-width:720px}
+.utilo h2{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:22px}
+.utilo h2 .q{font-size:22px}
+.utilo p{font-size:16px;max-width:62ch}
+.utilo a{color:var(--teal-dark);font-weight:700}
+.made{display:inline-flex;align-items:baseline;gap:8px;color:var(--night)}
+.logo{display:inline-flex;align-items:baseline;font-family:var(--display);font-weight:500;font-size:28px;line-height:1;color:var(--teal)}
+.logo svg{width:.559em;height:.56em;margin-left:.02em}
+a.logo{text-decoration:none}
+
+/* Visor de fotos */
+.lb[hidden]{display:none!important}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,31,27,.97);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;
+  padding:max(16px, env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right,0px)) max(16px, env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px))}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1100px;width:100%;margin:0 auto}
+.lb-top p{color:var(--ivory);font-size:16px;min-width:0}
+.lb-top .c{font-size:14px;opacity:.7;font-variant-numeric:tabular-nums;margin-left:8px}
+.lb-stage{min-height:0;display:flex;align-items:center;justify-content:center}
+.lb-stage img{width:100%;height:100%;max-width:1100px;object-fit:contain;display:block}
+.lb .ctl{display:flex;justify-content:center;gap:12px}
+.lb .ctl button{min-width:88px}
+.lb .ctl button:disabled{opacity:.3;cursor:default}
+.lb-top button{background:rgba(255,252,247,.12);color:var(--ivory);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:700;min-height:44px}
+.lb .ctl button{background:rgba(255,252,247,.12);color:var(--ivory);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:700;min-width:44px;min-height:44px}
+.flat .pic{aspect-ratio:4/3}
+.cond{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 40px;margin:0;padding:0;list-style:none}
+.cond li{padding:12px 0;border-bottom:1px solid rgba(28,43,38,.25);display:flex;justify-content:space-between;gap:16px}
+.cond li b{font-family:var(--display);font-weight:500;color:var(--teal);text-align:right}
+@media (max-width:620px){.cond{grid-template-columns:1fr}}
+.alt{color:var(--teal-dark);font-weight:700}
+.lb .ctl button:hover{background:rgba(255,252,247,.22)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="intro">
+      <p class="label">Sant Gervasi · Plaça Molina · Barcelona</p>
+      <h1>Oficina amueblada junto a Plaça Molina, con <span class="u">todo incluido</span></h1>
+      <p class="lead">Para una persona que quiera su propio espacio o para un equipo pequeño de dos o tres. Está libre y se puede entrar ya.</p>
+    </div>
+    <button class="cover" type="button" data-open="sala" data-group="todas" aria-label="Ampliar foto: Sala de reuniones para seis, con los puestos al fondo"><img src="fotos/sala.jpg" alt="Sala de reuniones para seis, con los puestos al fondo"></button>
+    <div class="facts">
+      <div class="fact"><span>Precio</span><b>450 € <small>/mes + IVA</small></b></div>
+      <div class="fact"><span>Entrada</span><b>Ya</b></div>
+      <div class="fact"><span>Superficie</span><b>~65 m²</b></div>
+      <div class="fact"><span>Para</span><b>1 a 3 personas</b></div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <h2>El espacio</h2>
+    <div class="yours">
+      <div class="card" data-open="puesto" data-group="trabajo">
+        <div class="ph"><img src="fotos/puesto.jpg" alt="" loading="lazy"></div>
+        <div class="tx"><h3>Zona de trabajo</h3><p>Tres puestos con mesas y sillas, y armarios para guardar cosas.</p><button class="see" type="button">Ver 3 fotos <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+      </div>
+      <div class="card" data-open="sala" data-group="reuniones">
+        <div class="ph"><img src="fotos/sala.jpg" alt="" loading="lazy"></div>
+        <div class="tx"><h3>Sala de reuniones</h3><p>Mesa para seis y pizarra. Es de uso compartido.</p><button class="see" type="button">Ver 2 fotos <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+      </div>
+      <div class="card" data-open="ventana" data-group="office">
+        <div class="ph"><img src="fotos/ventana.jpg" alt="" loading="lazy"></div>
+        <div class="tx"><h3>Rincón office</h3><p>Con nevera y cafetera, junto a la ventana.</p><button class="see" type="button">Ver foto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flat">
+    <div>
+      <p class="label">Incluido en el precio</p>
+      <h2>Llegas y te pones a trabajar</h2>
+      <ul>
+        <li><b>Luz, agua e internet</b><span>Fibra de 500 Mb, sin facturas aparte</span></li>
+        <li><b>Aire acondicionado y calefacción</b><span>Frío en verano y calor en invierno</span></li>
+        <li><b>Llave propia</b><span>Vienes cuando quieras, fines de semana incluidos</span></li>
+        <li><b>Edificio con portero</b><span>En una primera planta de Balmes con Vía Augusta</span></li>
+        <li><b>Sin ruido de calle</b><span>La oficina da a un patio interior</span></li>
+      </ul>
+    </div>
+    <button class="pic" type="button" data-open="entrada" data-group="trabajo" aria-label="Ampliar foto: Zona de trabajo vista desde la ventana"><img src="fotos/entrada.jpg" alt="Zona de trabajo vista desde la ventana" loading="lazy"></button>
+  </section>
+
+  <section class="all">
+    <button class="allbtn" type="button" data-open="sala" data-group="todas">
+      <span class="stack" aria-hidden="true"><img src="fotos/sala.jpg" alt=""><img src="fotos/puesto.jpg" alt=""><img src="fotos/ventana.jpg" alt=""></span>
+      <span class="t"><b>Ver todas las fotos</b><span>5 fotos de la oficina, una detrás de otra</span></span>
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </button>
+    <div hidden><button type="button" data-k="sala" aria-label="Ampliar foto: Sala de reuniones para seis, con los puestos al fondo"><img src="fotos/sala.jpg" alt="Sala de reuniones para seis, con los puestos al fondo" loading="lazy"></button><button type="button" data-k="puesto" aria-label="Ampliar foto: Zona de trabajo con la mesa grande y un puesto junto a la pared"><img src="fotos/puesto.jpg" alt="Zona de trabajo con la mesa grande y un puesto junto a la pared" loading="lazy"></button><button type="button" data-k="entrada" aria-label="Ampliar foto: Zona de trabajo vista desde la ventana"><img src="fotos/entrada.jpg" alt="Zona de trabajo vista desde la ventana" loading="lazy"></button><button type="button" data-k="ventana" aria-label="Ampliar foto: Puestos junto a la ventana y rincón con nevera y cafetera"><img src="fotos/ventana.jpg" alt="Puestos junto a la ventana y rincón con nevera y cafetera" loading="lazy"></button><button type="button" data-k="reuniones" aria-label="Ampliar foto: Vista hacia la sala de reuniones"><img src="fotos/reuniones.jpg" alt="Vista hacia la sala de reuniones" loading="lazy"></button></div>
+  </section>
+
+  <section class="sec">
+    <h2>Cómo es el día a día</h2>
+    <p style="max-width:62ch">Tengo mi despacho en la misma planta, al fondo y separado por una puerta. Así que, en la práctica, la oficina es para quien la alquile. Lo único que compartimos es la sala de reuniones cuando alguno de los dos la necesita.</p>
+    <p style="max-width:62ch">Está en Balmes, esquina con Vía Augusta, a dos minutos del FGC de Plaça Molina y con varias líneas de autobús.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Condiciones</h2>
+    <ul class="cond">
+      <li><span>Alquiler</span><b>450 €/mes + IVA</b></li>
+      <li><span>Gastos</span><b>Incluidos</b></li>
+      <li><span>Fianza</span><b>2 meses</b></li>
+      <li><span>Contrato mínimo</span><b>6 meses</b></li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2>¿Te interesa?</h2>
+    <p>Escríbeme por WhatsApp contándome a qué te dedicas y cuántas personas seríais, y quedamos para que la veas.</p>
+    <div class="row"><a class="wa" href="https://wa.me/34609803995?text=Hola%2C%20he%20visto%20el%20anuncio%20de%20la%20oficina%20en%20Pla%C3%A7a%20Molina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Escribir por WhatsApp</a>
+<div class="num"><span id="ph">609 80 39 95</span><button class="copy" id="copy" type="button" data-t="+34609803995">Copiar número</button></div></div>
+    <p class="small">También está en <a class="alt" href="https://www.idealista.com/inmueble/89328598/" target="_blank" rel="noopener">idealista</a>. Si no es para ti pero conoces a alguien que busque oficina, pásale este enlace.</p>
+  </section>
+
+  <section class="utilo" aria-labelledby="titulo-utilo">
+    <h2 id="titulo-utilo"><span class="logo" role="img" aria-label="utilo"><span>util</span><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="8.5" fill="none" stroke="#FF5A3C" stroke-width="3"></rect><circle cx="10" cy="10" r="3" fill="#FF5A3C"></circle></svg></span> <span class="q">Qué es Utilo</span></h2>
+    <p>Utilo prepara herramientas sencillas para pequeños comercios, negocios y particulares, para que pierdan menos tiempo en organizar su día a día: reservas, turnos, pedidos o webs como esta, cada cosa hecha a la medida de cada uno.</p>
+    <p>Esta web es un ejemplo; en <a href="https://utilo.digital" target="_blank" rel="noopener">utilo.digital</a> puedes ver lo que hacemos. Si conoces a alguien a quien le vendría bien algo así, escríbenos a <a href="mailto:utilo.digital@gmail.com">utilo.digital@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <p>Calle de Balmes, 266 · 1.ª planta · Barcelona. Visitas con cita.</p>
+    <p class="made">Web hecha por <a class="logo" href="https://utilo.digital" target="_blank" rel="noopener" aria-label="utilo, ver la web"><span>util</span><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="8.5" fill="none" stroke="#FF5A3C" stroke-width="3"></rect><circle cx="10" cy="10" r="3" fill="#FF5A3C"></circle></svg></a></p>
+  </footer>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Fotos de la oficina">
+  <div class="lb-top"><p><span id="lbcap"></span> <span class="c" id="lbn"></span></p><button id="close" type="button">Cerrar</button></div>
+  <div class="lb-stage"><img id="lbimg" alt=""></div>
+  <div class="ctl">
+    <button id="prev" type="button" aria-label="Foto anterior">←</button>
+    <button id="next" type="button" aria-label="Foto siguiente">→</button>
+  </div>
+</div>
+<script>
+(function(){
+  var groups={trabajo:['puesto','entrada','ventana'],reuniones:['sala','reuniones'],office:['ventana'],todas:['sala','puesto','entrada','ventana','reuniones']};
+  var order=[];
+  var lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap'),cnt=document.getElementById('lbn'),cur=0,last=null;
+  function srcOf(k){var el=document.querySelector('[data-k="'+k+'"] img');return el}
+  var pv=document.getElementById('prev'),nx=document.getElementById('next');
+  function show(n){if(n<0||n>=order.length)return;cur=n;var el=srcOf(order[cur]);img.src=el.src;img.alt=el.alt;cap.textContent=el.alt;cnt.textContent=(cur+1)+' / '+order.length;pv.disabled=cur===0;nx.disabled=cur===order.length-1;document.querySelector('.lb .ctl').hidden=order.length<2}
+  function open(k,g){last=document.activeElement;order=groups[g]||[k];show(Math.max(0,order.indexOf(k)));lb.hidden=false;document.getElementById('close').focus()}
+  function close(){lb.hidden=true;if(last)last.focus()}
+  var arrow='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+  document.querySelectorAll('.card[data-group]').forEach(function(card){
+    var g=groups[card.dataset.group];if(!g||g.length<2)return;
+    var ph=card.querySelector('.ph'),track=document.createElement('div'),dots=document.createElement('div');
+    track.className='track';dots.className='dots';
+    g.forEach(function(k,i){var s=srcOf(k),im=document.createElement('img');if(i)im.loading='lazy';im.src=s.getAttribute('src');im.alt=s.alt;track.appendChild(im);dots.appendChild(document.createElement('i'))});
+    function nav(cls,label,dir){var b=document.createElement('button');b.type='button';b.className='nav '+cls;b.setAttribute('aria-label',label);b.innerHTML=dir<0?arrow.replace('<path','<path transform="rotate(180 8 8)"'):arrow;
+      b.addEventListener('click',function(e){e.stopPropagation();track.scrollBy({left:dir*track.clientWidth,behavior:'smooth'})});return b}
+    var pb=nav('prev','Foto anterior',-1),nb=nav('next','Foto siguiente',1);
+    ph.innerHTML='';ph.appendChild(track);ph.appendChild(dots);ph.appendChild(pb);ph.appendChild(nb);
+    function idx(){return Math.max(0,Math.min(g.length-1,Math.round(track.scrollLeft/(track.clientWidth||1))))}
+    function upd(){var n=idx();[].forEach.call(dots.children,function(d,i){d.className=i===n?'on':''});pb.disabled=n===0;nb.disabled=n===g.length-1}
+    track.addEventListener('scroll',upd,{passive:true});
+    card.cur=function(){return g[idx()]};upd();
+  });
+  document.querySelectorAll('[data-open],[data-k]').forEach(function(el){el.addEventListener('click',function(){var z=el.closest('[data-zone]');open(el.cur?el.cur():(el.dataset.open||el.dataset.k),el.dataset.group||(z&&z.dataset.zone))})});
+  pv.onclick=function(){show(cur-1)};
+  nx.onclick=function(){show(cur+1)};
+  document.getElementById('close').onclick=close;
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-stage'))close()});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null});
+  var cp=document.getElementById('copy');
+  if(cp)cp.addEventListener('click',function(){
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('ph'));var s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Número seleccionado'}
+    try{navigator.clipboard.writeText(cp.dataset.t).then(function(){cp.textContent='Copiado'},sel)}catch(e){sel()}
+  });
+})();
+</script>
+</body>
+</html>
